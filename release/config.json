@@ -1,0 +1,29 @@
+{
+  "Farm": {
+    "Enabled": true,
+    "Command": "/farm",
+    "ChatMessageSenderName": "Farm",
+    "AttackIntervalSeconds": 0.3,
+    "HarvestSpeedMultiplier": 1.0,
+    "AttackIndex": 0,
+    "NoStaminaWhileFarming": true,
+    "AllowedDinoBlueprintPaths": [
+      "Ankylo_Character",
+      "Doed_Character",
+      "Beaver_Character",
+      "Castoroides_Character",
+      "Ankylo_Character_Aberrant",
+      "Doed_Character_Aberrant",
+      "Beaver_Character_Aberrant",
+      "Castoroides_Character_Aberrant",
+      "Ankylo_Character_X",
+      "Doed_Character_X",
+      "Beaver_Character_X",
+      "Castoroides_Character_X",
+      "Ankylo_Character_R",
+      "Doed_Character_R",
+      "Beaver_Character_R",
+      "Castoroides_Character_R"
+    ]
+  }
+}

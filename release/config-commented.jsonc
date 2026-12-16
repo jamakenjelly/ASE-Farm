@@ -1,0 +1,44 @@
+// Commands:
+//   /farm - toggles farming mode on/off for a whitelisted dino you're
+//           carrying. Chat command name follows "Command" below.
+{
+  "Farm": {
+    "Enabled": true,
+    "Command": "/farm",
+    "ChatMessageSenderName": "Farm",
+    // Base seconds between farming attacks, before HarvestSpeedMultiplier
+    // and the server's harvest rate (below) are applied.
+    "AttackIntervalSeconds": 4.0,
+
+    // How fast a whitelisted carried dino auto-attacks while /farm is
+    // active. Applied ON TOP OF the server's own current
+    // HarvestAmountMultiplier, which is read live every tick (so it
+    // automatically follows weekend rates or any other change to the
+    // server's harvest rate - no need to update this to match). 1.0 =
+    // attack speed just tracks whatever the server's harvest rate
+    // currently is; 2.0 = twice that; 0.5 = half.
+    "HarvestSpeedMultiplier": 1.0,
+    "AttackIndex": 0,
+    "NoStaminaWhileFarming": true,
+    "AllowedDinoBlueprintPaths": [
+      "Ankylo_Character",
+      "Doed_Character",
+      "Beaver_Character",
+      "Castoroides_Character",
+      "Ankylo_Character_Aberrant",
+      "Doed_Character_Aberrant",
+      "Beaver_Character_Aberrant",
+      "Castoroides_Character_Aberrant",
+      "Ankylo_Character_X",
+      "Doed_Character_X",
+      "Beaver_Character_X",
+      "Castoroides_Character_X",
+      "Ankylo_Character_R",
+      "Doed_Character_R",
+      "Beaver_Character_R",
+      "Castoroides_Character_R"
+      // Entries may be full blueprint paths or unique path fragments.
+      // An empty list disables /farm for every dino.
+    ]
+  }
+}

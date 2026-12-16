@@ -1,0 +1,7 @@
+{
+  "FullName": "Farm",
+  "Description": "Allows explicitly whitelisted carried dinos to attack and harvest while preventing creature damage.",
+  "Version": 0.1,
+  "MinApiVersion": 3.56,
+  "Dependencies": []
+}
